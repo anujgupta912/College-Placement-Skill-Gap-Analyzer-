@@ -1,0 +1,201 @@
+Student_ID,Branch,CGPA,Internships,Projects,Skills,Placed,Role,Package_LPA
+STU001,ECE,6.66,2,1,"Deep Learning, Git, Pandas, SQL, Scikit-learn, Statistics",Yes,ML Engineer,11.97
+STU002,ECE,8.02,0,1,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,8.88
+STU003,CSE,7.99,1,1,"Java, Jira, Selenium",No,Not Placed,0.0
+STU004,CSE,7.5,1,2,"Matplotlib, Statistics",No,Not Placed,0.0
+STU005,ECE,8.09,1,4,"Git, Jira, REST API, SQL, Selenium",Yes,QA Engineer,8.43
+STU006,ECE,7.31,1,1,"Docker, HTML/CSS",No,Not Placed,0.0
+STU007,ECE,8.47,1,1,"Deep Learning, Git, NumPy, Pandas, Python, SQL",Yes,ML Engineer,11.18
+STU008,CSE,6.77,0,4,"Docker, NumPy",No,Not Placed,0.0
+STU009,ECE,7.32,1,4,"Matplotlib, Python, Statistics, Tableau",Yes,Data Analyst,8.58
+STU010,ECE,8.2,0,1,"Deep Learning, Git, NumPy, Pandas, Python, Scikit-learn, Statistics",Yes,ML Engineer,11.27
+STU011,ECE,6.76,0,2,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,7.31
+STU012,IT,9.04,1,3,"C++, Docker, Git, Java, Python, SQL, System Design",Yes,Software Engineer,11.55
+STU013,CSE,8.17,0,1,"Git, Manual Testing, Python, SQL, Selenium",Yes,QA Engineer,3.75
+STU014,CSE,6.87,1,4,"Git, HTML/CSS, JavaScript, Node.js, REST API",Yes,Web Developer,7.93
+STU015,ECE,7.72,0,3,"Git, Jira, Manual Testing, Python",Yes,QA Engineer,4.98
+STU016,ME,7.95,1,4,"Excel, Tableau",No,Not Placed,0.0
+STU017,IT,6.45,2,1,"Docker, Git, SQL, Selenium",No,Not Placed,0.0
+STU018,ECE,7.23,0,4,"HTML/CSS, Jira",No,Not Placed,0.0
+STU019,CSE,9.09,1,4,"Deep Learning, NumPy, Scikit-learn, Statistics",Yes,ML Engineer,13.1
+STU020,IT,7.45,0,2,"Matplotlib, Power BI, Python, Tableau",Yes,Data Analyst,5.92
+STU021,ECE,8.42,1,3,"Git, HTML/CSS, Node.js, React",Yes,Web Developer,11.58
+STU022,CSE,6.97,0,2,"Pandas, Scikit-learn",No,Not Placed,0.0
+STU023,CSE,7.81,2,1,"Matplotlib, Python, SQL",No,Not Placed,0.0
+STU024,CSE,8.69,1,4,"JavaScript, Manual Testing, MongoDB, REST API, React, SQL",Yes,Web Developer,11.58
+STU025,ECE,6.02,1,3,"Excel, JavaScript, Matplotlib, Pandas, Power BI, Python, SQL, Statistics, Tableau",Yes,Data Analyst,7.56
+STU026,CSE,7.26,0,2,"C++, DSA, Docker, Git, Python, SQL, System Design",Yes,Software Engineer,9.24
+STU027,ME,7.88,0,4,"Excel, Manual Testing, Matplotlib, Pandas, Power BI, Python, SQL, Tableau",Yes,Data Analyst,5.18
+STU028,ECE,8.01,2,4,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,10.41
+STU029,CSE,7.27,1,1,"Git, JavaScript, MongoDB, REST API, React, SQL",Yes,Web Developer,9.26
+STU030,IT,8.66,1,4,"Git, HTML/CSS, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,10.07
+STU031,IT,8.28,1,3,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,8.62
+STU032,IT,7.01,1,3,"Matplotlib, Node.js, Power BI",No,Not Placed,0.0
+STU033,ECE,9.05,1,1,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,8.93
+STU034,CSE,6.82,0,2,"Git, Jira, Manual Testing, Python",Yes,QA Engineer,4.1
+STU035,ECE,8.36,0,3,"Python, Selenium",No,Not Placed,0.0
+STU036,CSE,9.69,1,1,"DSA, Git, Python, System Design, Tableau",Yes,Software Engineer,11.7
+STU037,CSE,8.07,1,2,"Excel, Matplotlib, Pandas, Power BI, Python, SQL, Statistics, Tableau",Yes,Data Analyst,9.47
+STU038,CSE,7.44,1,4,"C++, DSA, Docker, Git, Java, Python, SQL, System Design",Yes,Software Engineer,9.38
+STU039,ECE,7.34,1,4,"C++, Git, Manual Testing, Matplotlib",No,Not Placed,0.0
+STU040,ECE,7.68,2,3,"Git, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,8.66
+STU041,ME,5.95,0,1,"NumPy, SQL, Scikit-learn, Statistics",Yes,ML Engineer,9.8
+STU042,ME,7.29,1,3,"Matplotlib, Power BI",No,Not Placed,0.0
+STU043,CSE,7.48,1,4,"Git, HTML/CSS, JavaScript, Manual Testing, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,5.78
+STU044,CSE,7.19,1,2,"Git, Node.js, React, SQL",Yes,Web Developer,9.23
+STU045,ECE,8.56,1,3,"Deep Learning, Git, NumPy, Pandas, Python, SQL, Scikit-learn, Statistics",Yes,ML Engineer,14.0
+STU046,ECE,7.93,0,2,"Git, HTML/CSS, JavaScript, Node.js",Yes,Web Developer,10.18
+STU047,CSE,6.95,0,4,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, Python, REST API, React, SQL",Yes,Web Developer,7.68
+STU048,CSE,6.98,1,1,"Excel, MongoDB, SQL, Tableau",No,Not Placed,0.0
+STU049,IT,7.2,0,4,"Deep Learning, Git, NumPy, Python, Scikit-learn, Statistics",Yes,ML Engineer,12.28
+STU050,IT,6.89,0,2,"Manual Testing, Node.js, NumPy, Power BI",No,Not Placed,0.0
+STU051,CSE,6.69,1,4,"Java, MongoDB, Node.js",No,Not Placed,0.0
+STU052,IT,7.32,1,4,"JavaScript, MongoDB, NumPy",No,Not Placed,0.0
+STU053,CSE,7.54,2,3,"Deep Learning, NumPy, Pandas, Statistics",Yes,ML Engineer,13.11
+STU054,IT,7.54,0,1,"Power BI, SQL, Statistics, Tableau",No,Not Placed,0.0
+STU055,ME,5.5,2,4,"DSA, Deep Learning, SQL",No,Not Placed,0.0
+STU056,IT,6.85,1,2,"Docker, HTML/CSS, React, SQL",No,Not Placed,0.0
+STU057,CSE,6.45,1,2,"JavaScript, Matplotlib, SQL, Selenium",No,Not Placed,0.0
+STU058,ECE,8.75,1,3,"Git, Jira, Python, REST API, SQL",Yes,QA Engineer,6.28
+STU059,ECE,6.87,1,2,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,5.63
+STU060,ECE,6.66,2,1,"Deep Learning, Git, Matplotlib, NumPy, Pandas, Python, SQL, Scikit-learn, Statistics",Yes,ML Engineer,12.85
+STU061,ME,7.75,1,3,"DSA, Docker, Git, MongoDB, Python, SQL, System Design",Yes,Software Engineer,13.01
+STU062,CSE,8.13,0,2,"JavaScript, Matplotlib, Scikit-learn",No,Not Placed,0.0
+STU063,ECE,6.79,0,4,"Git, JavaScript, NumPy",No,Not Placed,0.0
+STU064,IT,5.5,1,3,"HTML/CSS, Java, SQL",No,Not Placed,0.0
+STU065,ME,7.95,1,1,"Matplotlib, Pandas, REST API",No,Not Placed,0.0
+STU066,ME,7.13,1,3,"Excel, Manual Testing, NumPy, System Design",No,Not Placed,0.0
+STU067,ME,7.88,1,3,"DSA, Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,5.87
+STU068,CSE,8.54,1,1,"Git, Jira, Manual Testing, SQL, Selenium",Yes,QA Engineer,7.75
+STU069,IT,6.19,1,3,"Git, HTML/CSS, JavaScript, MongoDB",No,Not Placed,0.0
+STU070,ECE,8.92,0,2,"DSA, Matplotlib, MongoDB",No,Not Placed,0.0
+STU071,CSE,8.09,0,1,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,6.79
+STU072,ME,9.22,0,3,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,9.09
+STU073,ECE,8.0,0,3,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,8.71
+STU074,IT,7.61,0,3,"Deep Learning, Git, NumPy, Python, SQL, Scikit-learn, Statistics",Yes,ML Engineer,11.18
+STU075,IT,6.63,0,3,"Docker, Java",No,Not Placed,0.0
+STU076,ECE,7.49,1,3,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,6.7
+STU077,ME,7.31,1,4,"JavaScript, Node.js",No,Not Placed,0.0
+STU078,CSE,7.88,0,2,"Docker, JavaScript, Tableau",No,Not Placed,0.0
+STU079,CSE,6.55,1,4,"Jira, Manual Testing, Node.js, NumPy",No,Not Placed,0.0
+STU080,ECE,9.01,0,3,"Node.js, React, SQL, System Design",No,Not Placed,0.0
+STU081,ECE,7.3,2,4,"Excel, Matplotlib, Pandas, Power BI, Python, SQL, Statistics, Tableau",Yes,Data Analyst,10.05
+STU082,CSE,7.85,0,4,"Excel, Java, Matplotlib, Power BI, Python, SQL, Statistics, Tableau",Yes,Data Analyst,5.71
+STU083,IT,7.07,0,1,"Deep Learning, System Design",No,Not Placed,0.0
+STU084,IT,5.84,0,3,"Java, React",No,Not Placed,0.0
+STU085,ME,8.45,2,2,"Jira, Manual Testing, Python, REST API, Selenium",Yes,QA Engineer,8.06
+STU086,CSE,7.63,0,1,"Java, MongoDB, Python, REST API",No,Not Placed,0.0
+STU087,ECE,7.47,0,2,"Deep Learning, Git, Statistics",No,Not Placed,0.0
+STU088,CSE,6.63,0,3,"Excel, HTML/CSS, Selenium",No,Not Placed,0.0
+STU089,ME,6.73,1,4,"Matplotlib, Python, SQL, Statistics, Tableau",Yes,Data Analyst,7.02
+STU090,IT,7.39,0,3,"C++, DSA, Docker, Excel, Git, Java, Python, SQL, System Design",Yes,Software Engineer,10.62
+STU091,IT,8.68,1,4,"Deep Learning, MongoDB, Python, SQL, Statistics",Yes,ML Engineer,13.87
+STU092,CSE,6.96,0,1,"DSA, Pandas, REST API, SQL",No,Not Placed,0.0
+STU093,IT,7.5,0,4,"Java, Selenium",No,Not Placed,0.0
+STU094,IT,7.63,0,4,"Git, Pandas, SQL, Scikit-learn",Yes,ML Engineer,9.16
+STU095,IT,8.02,0,3,"Scikit-learn, System Design",No,Not Placed,0.0
+STU096,IT,7.9,1,1,"MongoDB, Python, REST API",No,Not Placed,0.0
+STU097,ME,9.21,1,2,"Git, MongoDB, Node.js, REST API",Yes,Web Developer,9.56
+STU098,IT,8.17,0,4,"C++, DSA, Docker, Excel, SQL",Yes,Software Engineer,7.92
+STU099,CSE,6.68,0,4,"Deep Learning, Git, NumPy, Statistics",Yes,ML Engineer,7.15
+STU100,ME,5.64,0,1,"JavaScript, REST API",No,Not Placed,0.0
+STU101,CSE,7.15,0,3,"Jira, Pandas, Statistics",No,Not Placed,0.0
+STU102,ME,6.74,1,4,"Git, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,8.02
+STU103,IT,6.36,0,3,"HTML/CSS, Java, Tableau",No,Not Placed,0.0
+STU104,IT,8.91,1,2,"Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,6.89
+STU105,CSE,6.17,0,4,"Manual Testing, Power BI",No,Not Placed,0.0
+STU106,ME,7.82,0,4,"HTML/CSS, MongoDB",No,Not Placed,0.0
+STU107,ECE,6.34,1,3,"MongoDB, NumPy",No,Not Placed,0.0
+STU108,ECE,7.76,2,3,"Deep Learning, MongoDB",No,Not Placed,0.0
+STU109,ECE,8.48,0,2,"Git, HTML/CSS, JavaScript, React, SQL",Yes,Web Developer,10.7
+STU110,CSE,8.94,1,1,"Docker, HTML/CSS, NumPy",No,Not Placed,0.0
+STU111,CSE,7.92,0,1,"Matplotlib, Pandas, Python, Statistics",Yes,Data Analyst,7.52
+STU112,CSE,5.71,1,3,"DSA, Deep Learning, React",No,Not Placed,0.0
+STU113,ECE,7.66,1,1,"JavaScript, Matplotlib, Python",No,Not Placed,0.0
+STU114,CSE,7.61,0,1,"Matplotlib, Python, SQL, Tableau",Yes,Data Analyst,6.53
+STU115,IT,7.7,2,4,"Git, Python, REST API, SQL, Selenium",Yes,QA Engineer,6.81
+STU116,ECE,9.22,0,3,"C++, DSA, Git, Java, System Design",Yes,Software Engineer,11.6
+STU117,CSE,7.98,0,2,"DSA, Jira, SQL",No,Not Placed,0.0
+STU118,ME,7.93,0,1,"Matplotlib, Scikit-learn",No,Not Placed,0.0
+STU119,ME,8.28,0,2,"Deep Learning, HTML/CSS, JavaScript, MongoDB, REST API, React",Yes,Web Developer,7.75
+STU120,CSE,6.96,0,1,"HTML/CSS, Pandas, Statistics",No,Not Placed,0.0
+STU121,ME,6.96,0,4,"DSA, Docker, Git, Java, Python, System Design",Yes,Software Engineer,7.64
+STU122,IT,8.26,2,1,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, Pandas, REST API, React, SQL",Yes,Web Developer,11.23
+STU123,CSE,9.0,2,1,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, React, SQL",Yes,Web Developer,13.37
+STU124,IT,7.87,1,2,"Excel, Pandas, Python, SQL, Selenium",Yes,Data Analyst,7.88
+STU125,ECE,7.5,1,1,"Deep Learning, NumPy",No,Not Placed,0.0
+STU126,CSE,8.9,0,1,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,8.65
+STU127,CSE,7.83,0,4,"DSA, JavaScript, NumPy, SQL",No,Not Placed,0.0
+STU128,ECE,5.68,1,1,"Excel, REST API, SQL, Scikit-learn",No,Not Placed,0.0
+STU129,CSE,5.5,1,4,"NumPy, Power BI",No,Not Placed,0.0
+STU130,IT,8.71,0,1,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,8.07
+STU131,ECE,7.58,1,2,"JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,9.17
+STU132,ECE,9.27,0,1,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,8.4
+STU133,ECE,8.42,2,2,"C++, Docker, Git, Java, Python, SQL, System Design",Yes,Software Engineer,11.96
+STU134,IT,8.42,2,2,"Excel, Matplotlib, Power BI, Python, SQL, Statistics",Yes,Data Analyst,10.58
+STU135,ME,7.58,1,2,"Git, HTML/CSS, JavaScript, Manual Testing, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,7.27
+STU136,ECE,6.78,2,4,"Deep Learning, Git, NumPy, Python, SQL",Yes,ML Engineer,10.03
+STU137,CSE,7.31,0,4,"C++, Docker, Git, Node.js, System Design",Yes,Software Engineer,12.41
+STU138,ME,8.73,0,4,"JavaScript, MongoDB, Node.js, NumPy, REST API, React",Yes,Web Developer,11.11
+STU139,ECE,6.78,1,4,"Excel, Selenium",No,Not Placed,0.0
+STU140,CSE,6.82,1,4,"C++, DSA, Git, Java, Python, SQL",Yes,Software Engineer,11.67
+STU141,IT,7.86,2,1,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,10.12
+STU142,CSE,7.92,1,4,"Git, Jira, Manual Testing, Python, REST API, Selenium",Yes,QA Engineer,7.52
+STU143,CSE,7.59,1,1,"Git, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,7.46
+STU144,ECE,6.87,0,4,"Git, JavaScript, Manual Testing, MongoDB, React, SQL",Yes,Web Developer,7.56
+STU145,ECE,8.24,1,2,"HTML/CSS, JavaScript",No,Not Placed,0.0
+STU146,CSE,7.41,0,3,"Excel, JavaScript",No,Not Placed,0.0
+STU147,CSE,8.09,0,2,"Jira, Manual Testing, Python, SQL",Yes,QA Engineer,4.87
+STU148,IT,7.39,2,3,"Excel, Pandas, Power BI, Python, Statistics, Tableau",Yes,Data Analyst,7.25
+STU149,CSE,6.74,1,3,"Docker, Power BI, Scikit-learn, Selenium",No,Not Placed,0.0
+STU150,IT,7.51,1,3,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,6.03
+STU151,CSE,8.29,1,2,"C++, Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,5.55
+STU152,CSE,7.4,1,2,"Deep Learning, Git, NumPy, Pandas, Python, SQL, Scikit-learn, Statistics",Yes,ML Engineer,10.81
+STU153,CSE,6.14,0,1,"Manual Testing, NumPy",No,Not Placed,0.0
+STU154,ME,7.44,1,2,"Manual Testing, Power BI",No,Not Placed,0.0
+STU155,ME,9.02,1,1,"Deep Learning, NumPy, Python, SQL, Scikit-learn, Statistics",Yes,ML Engineer,13.03
+STU156,CSE,7.37,0,2,"Manual Testing, MongoDB",No,Not Placed,0.0
+STU157,ECE,7.89,0,1,"Deep Learning, NumPy, Pandas, Python, SQL, Scikit-learn, Statistics",Yes,ML Engineer,9.72
+STU158,IT,7.73,0,1,"Deep Learning, Statistics",No,Not Placed,0.0
+STU159,IT,7.61,1,4,"Docker, Java, Pandas, Python",No,Not Placed,0.0
+STU160,IT,7.49,1,1,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,4.43
+STU161,ECE,7.72,2,2,"Excel, Pandas, Power BI, Python, SQL, Statistics, Tableau",Yes,Data Analyst,9.43
+STU162,CSE,7.4,0,4,"Power BI, System Design",No,Not Placed,0.0
+STU163,CSE,6.25,1,2,"DSA, Matplotlib, Tableau",No,Not Placed,0.0
+STU164,CSE,7.47,2,4,"Matplotlib, Pandas, Power BI, Python, SQL, Statistics, Tableau",Yes,Data Analyst,6.53
+STU165,CSE,6.58,1,1,"Deep Learning, Node.js, Selenium",No,Not Placed,0.0
+STU166,IT,8.52,2,2,"C++, DSA, Docker, Python, Statistics, System Design",Yes,Software Engineer,13.27
+STU167,CSE,8.54,0,2,"DSA, Deep Learning",No,Not Placed,0.0
+STU168,ECE,7.12,1,1,"Java, Power BI, Scikit-learn",No,Not Placed,0.0
+STU169,ECE,7.14,0,1,"Git, JavaScript, MongoDB, Node.js, REST API, React",Yes,Web Developer,6.32
+STU170,CSE,7.88,0,4,"Power BI, Statistics",No,Not Placed,0.0
+STU171,IT,8.59,1,2,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, SQL",Yes,Web Developer,8.2
+STU172,CSE,6.77,1,2,"Git, Jira, Manual Testing, Python, REST API, SQL, Selenium",Yes,QA Engineer,6.39
+STU173,IT,8.92,0,2,"Docker, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,9.35
+STU174,IT,7.33,1,1,"Matplotlib, Pandas, Power BI, Python, SQL, Statistics",Yes,Data Analyst,8.04
+STU175,CSE,8.03,1,3,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,9.96
+STU176,IT,5.7,2,2,"Power BI, Scikit-learn",No,Not Placed,0.0
+STU177,IT,9.0,2,2,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, SQL",Yes,Web Developer,9.99
+STU178,CSE,7.61,0,2,"DSA, Deep Learning, Git, Manual Testing",No,Not Placed,0.0
+STU179,CSE,8.2,0,2,"Deep Learning, Git, Pandas, Python, SQL, Scikit-learn, Statistics",Yes,ML Engineer,10.25
+STU180,CSE,8.52,2,1,"C++, Docker, Git, Java, SQL, System Design",Yes,Software Engineer,10.93
+STU181,IT,8.26,1,4,"Matplotlib, Pandas, Power BI, Python, SQL, Statistics, Tableau",Yes,Data Analyst,6.75
+STU182,ECE,8.52,1,3,"Docker, NumPy, Python, SQL, Statistics",Yes,ML Engineer,12.25
+STU183,CSE,8.14,0,4,"C++, MongoDB, Selenium",No,Not Placed,0.0
+STU184,ME,7.99,2,1,"HTML/CSS, MongoDB, REST API, SQL",Yes,Web Developer,9.69
+STU185,ECE,6.62,1,1,"JavaScript, MongoDB, Node.js, Power BI",No,Not Placed,0.0
+STU186,CSE,8.26,0,3,"Git, HTML/CSS, JavaScript, MongoDB, Node.js, REST API, React, SQL",Yes,Web Developer,8.77
+STU187,ECE,5.64,0,2,"JavaScript, Scikit-learn",No,Not Placed,0.0
+STU188,IT,7.65,0,1,"C++, DSA, Docker, Git, Java, Python, SQL, System Design",Yes,Software Engineer,9.29
+STU189,CSE,6.94,0,3,"Excel, Matplotlib, Pandas, Power BI, SQL",Yes,Data Analyst,4.71
+STU190,ECE,5.9,0,2,"JavaScript, Manual Testing",No,Not Placed,0.0
+STU191,CSE,7.37,1,4,"Deep Learning, NumPy, Pandas, Python, SQL, Statistics",Yes,ML Engineer,11.88
+STU192,CSE,7.87,1,1,"DSA, Jira, Python, Selenium",No,Not Placed,0.0
+STU193,CSE,6.34,2,1,"C++, DSA, Python, SQL",Yes,Software Engineer,10.01
+STU194,ME,7.74,1,1,"DSA, Git, SQL, System Design",Yes,Software Engineer,8.8
+STU195,IT,8.11,2,4,"Excel, Matplotlib, Pandas, Power BI, Python, SQL, Statistics, Tableau",Yes,Data Analyst,10.08
+STU196,CSE,8.19,1,1,"Deep Learning, JavaScript, Pandas, Python, SQL, Statistics",Yes,ML Engineer,10.94
+STU197,CSE,9.8,1,2,"C++, DSA, Docker, Git, Java, Python, SQL, System Design",Yes,Software Engineer,12.69
+STU198,IT,7.57,2,3,"C++, Power BI, Python, SQL, Statistics",Yes,Data Analyst,7.28
+STU199,CSE,7.65,0,2,"C++, Excel, Matplotlib, Pandas, Power BI, Python, SQL, Tableau",Yes,Data Analyst,7.64
+STU200,ECE,7.72,1,4,"DSA, Java, REST API, Statistics",No,Not Placed,0.0
